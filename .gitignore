@@ -1,0 +1,13 @@
+venv/
+.venv/
+.vscode/
+__pycache__/
+.pytest_cache/
+db.sqlite3
+.DS_Store 
+.env
+.llm_credentials.json
+.llm_preferences.json
+.llm_credentials.json.*.tmp
+.llm_preferences.json.*.tmp
+*.mp3
